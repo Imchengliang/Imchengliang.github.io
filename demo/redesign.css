@@ -1,4 +1,4 @@
-/* OntoWEEE research-grade visual layer. Loaded after style.css; presentation only. */
+/* WEEE knowledge graph presentation styles. */
 :root{
   --ink:#16262e;--muted:#5d6f76;--teal:#0f6f78;--blue:#2f5f8f;--line:#dfe6e8;--paper:#f6f8f8;--surface:#ffffff;
   --nav:#ffffff;--amber:#b7791f;--amber-bg:#fdf5e6;--red:#b42318;--red-bg:#fdecea;--teal-bg:#eaf4f4;
@@ -10,7 +10,17 @@ h2,.walkthrough-panel h2,#case-title{font-family:"Source Serif 4",Georgia,serif;
 
 /* Header */
 header{height:60px;background:var(--surface);color:var(--ink);border-bottom:1px solid var(--line);gap:36px;padding:0 24px}
-.brand{color:var(--ink);font-size:18px;font-weight:600}
+.brand{color:var(--ink);font-size:18px;font-weight:600;line-height:1.2}
+@media(max-width:1050px){
+  header .brand{font-size:16px;text-wrap:balance}
+  header .tab{padding-inline:10px}
+}
+@media(max-width:880px){
+  body header{height:auto;flex-wrap:wrap;gap:4px;padding-block:10px}
+  header .brand{flex-basis:100%}
+  header nav{flex-wrap:wrap}
+  header .tab{height:40px}
+}
 .brand-mark{font-size:28px;color:var(--teal)}.brand-mark span{color:var(--amber);font-size:18px}
 .tab{height:60px;padding:0 18px;color:var(--muted);font-weight:500;border-bottom:2px solid transparent}
 .tab:hover{background:var(--teal-bg);color:var(--ink)}
